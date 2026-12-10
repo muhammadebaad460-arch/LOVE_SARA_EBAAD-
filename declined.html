@@ -1,0 +1,210 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Decision | Sara Mehar</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+    <link rel="stylesheet" href="../css/animations.css">
+
+    <style>
+        .reason-section {
+            width: 100%;
+            margin-top: 30px;
+            padding: 25px;
+            border: 1px solid rgba(190, 100, 130, 0.3);
+            border-radius: 20px;
+            background: rgba(255, 225, 232, 0.15);
+            text-align: left;
+        }
+
+        .reason-section h2,
+        .reason-section p {
+            text-align: center;
+        }
+
+        .reason-section textarea {
+            width: 100%;
+            min-height: 140px;
+            margin-top: 15px;
+            padding: 16px;
+            resize: vertical;
+            border: 1px solid #d9a0b0;
+            border-radius: 14px;
+            outline: none;
+            background: rgba(255,255,255,0.9);
+            color: #542333;
+            font-family: inherit;
+            font-size: 16px;
+        }
+
+        .reason-section textarea:focus {
+            border-color: #bd5577;
+            box-shadow: 0 0 12px rgba(189,85,119,0.2);
+        }
+
+        .reason-submit {
+            display: block;
+            width: 100%;
+            margin-top: 15px;
+            padding: 14px;
+            border: none;
+            border-radius: 30px;
+            background: linear-gradient(135deg, #c76b89, #91415f);
+            color: white;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .reason-submit:hover {
+            transform: translateY(-2px);
+        }
+
+        .reason-status {
+            margin-top: 12px;
+            text-align: center;
+            font-size: 14px;
+        }
+
+        @media(max-width: 600px) {
+            .reason-section {
+                padding: 18px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<main class="website-container">
+
+    <section class="screen active">
+
+        <div class="glass-card content-card result-card">
+
+            <span class="page-number">07 — YOUR DECISION</span>
+
+            <div class="celebration-icon">♡</div>
+
+            <div class="language-block">
+
+                <span class="language-label">ENGLISH</span>
+
+                <h1>Thank You, Sara.</h1>
+
+                <h2>Your Decision Matters</h2>
+
+                <p>
+                    Thank you for taking the time
+                    to read my words and share
+                    your honest decision.
+                </p>
+
+                <p>
+                    I respect your choice.
+                    Your comfort, happiness,
+                    and feelings matter.
+                </p>
+
+                <p>
+                    There is no pressure to explain
+                    anything. I simply wish you
+                    happiness and peace.
+                </p>
+
+            </div>
+
+            <div class="language-block roman-section">
+
+                <span class="language-label">ROMAN ENGLISH</span>
+
+                <h2>Tumhara Faisla Ahm Hai</h2>
+
+                <p>
+                    Meri baatein parhne aur apna
+                    honest decision share karne
+                    ke liye thank you.
+                </p>
+
+                <p>
+                    Main tumhare faislay ki respect
+                    karta hoon. Tumhari khushi,
+                    comfort aur feelings important hain.
+                </p>
+
+                <p>
+                    Kisi bhi baat ki wajah batane
+                    ka koi pressure nahi hai.
+                    Meri taraf se tumhare liye
+                    best wishes.
+                </p>
+
+            </div>
+
+            <!-- OPTIONAL REASON BOX -->
+
+            <div class="reason-section">
+
+                <h2>♡ May I Ask You Something?</h2>
+
+                <p>
+                    Would you like to share why
+                    you chose to say no?
+                    You can write anything you feel
+                    comfortable sharing.
+                </p>
+
+                <textarea
+                    id="declinedMessage"
+                    maxlength="2000"
+                    placeholder="Your thoughts (optional)..."
+                ></textarea>
+
+                <button
+                    type="button"
+                    class="reason-submit"
+                    onclick="submitDeclinedMessage()"
+                >
+                    Submit Response
+                </button>
+
+                <p id="declinedStatus" class="reason-status"></p>
+
+            </div>
+
+            <p class="small-note">
+                Your choice is respected. Always.
+            </p>
+
+        </div>
+
+    </section>
+
+</main>
+
+<script src="../js/script.js"></script>
+<script src="../js/proposal.js"></script>
+
+<script>
+    function submitDeclinedMessage() {
+
+        const message =
+            document.getElementById("declinedMessage").value.trim();
+
+        const status =
+            document.getElementById("declinedStatus");
+
+        status.textContent =
+            "Response box ready! Database connection will be added next.";
+
+        console.log("Declined response message:", message);
+    }
+</script>
+
+</body>
+</html>
